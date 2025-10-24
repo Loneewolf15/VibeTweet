@@ -1,0 +1,5 @@
+{
+  "name": "vibeTweet",
+  "description": "An AI-powered app to generate 'vibey' tweets from company information and create unique logo variations using Google's AI models.",
+  "requestFramePermissions": []
+}
